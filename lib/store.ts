@@ -21,7 +21,7 @@ export interface Block {
   icon?: string
   properties: Record<string, any>
   xmlTemplate?: string
-  tabId: string
+  tabId?: string
 }
 
 export interface CustomBlock {
